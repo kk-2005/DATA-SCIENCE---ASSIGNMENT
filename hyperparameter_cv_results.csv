@@ -1,0 +1,6 @@
+Model,CV_RMSE,Training_Time,Best_Parameters
+Linear Regression,1018.0870461268771,0.06239128112792969,{}
+Decision Tree,1441.7021603618984,2.109891653060913,"{'model__min_samples_split': 5, 'model__min_samples_leaf': 4, 'model__max_depth': None}"
+Random Forest,1321.7558447056624,2.5180163383483887,"{'model__n_estimators': 300, 'model__min_samples_split': 5, 'model__min_samples_leaf': 2, 'model__max_depth': None}"
+Gradient Boosting,1120.1751618343183,1.0060186386108398,"{'model__n_estimators': 200, 'model__max_depth': 2, 'model__learning_rate': 0.1}"
+Hist Gradient Boosting,1335.4186961935352,0.7303829193115234,"{'model__max_leaf_nodes': 20, 'model__max_iter': 200, 'model__learning_rate': 0.1}"
